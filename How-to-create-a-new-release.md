@@ -18,7 +18,13 @@ Either wait for the conda-forge bot to pickup the new version ([example](https:/
 
 ## Create Docker and Apptainer Images
 
-First, wait for the conda-forge release to 
+1. Wait for the conda-forge release process to finish. 
+2. Check [here](https://anaconda.org/conda-forge/openfe/files) to see if the new version shows up.
+3. Once the version shows up, go [here](https://github.com/OpenFreeEnergy/openfe/actions/workflows/docker.yaml) and click the "Run workflow" button, select the main branch (should be selected by default) and then click "Run workflow" button.
+
+![image](https://github.com/OpenFreeEnergy/openfe/assets/11765982/c480a56d-510f-4f60-9bd8-7939ea34e7bd)
+
+4. After the workflow finishes, the images should show up [here](https://github.com/OpenFreeEnergy/openfe/pkgs/container/openfe)
 
 ## Create Single File Installers
 
