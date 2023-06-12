@@ -28,4 +28,31 @@ Either wait for the conda-forge bot to pickup the new version ([example](https:/
 
 ## Create Single File Installers
 
-Steps go here
+1. Wait for the conda-forge release process to finish. 
+2. Check [here](https://anaconda.org/conda-forge/openfe/files) to see if the new version shows up.
+3. Once the version shows up, go [here](https://github.com/OpenFreeEnergy/openfe/actions/workflows/installer.yaml) and click the "Run workflow" button, select the main branch (should be selected by default) and then click "Run workflow" button. 
+
+![image](https://github.com/OpenFreeEnergy/openfe/assets/11765982/c480a56d-510f-4f60-9bd8-7939ea34e7bd)
+
+4. Once the workflow finishes (both jobs need to finish) go to the "Summary" page for the workflow:
+
+![image](https://github.com/OpenFreeEnergy/openfe/assets/11765982/485e4e74-c56e-4055-abef-639ec0b1ce0e)
+
+5. Then scroll down to the "Artifacts" section (Note: Even if the Linux job finishes, the artifacts will not show up until both jobs are done)
+
+![image](https://github.com/OpenFreeEnergy/openfe/assets/11765982/5454156a-40a1-4429-884d-b2094699cc38)
+
+6. Download both artifacts and unzip them.
+7. Go back to the [release](https://github.com/OpenFreeEnergy/openfe/releases) you just made and click "Edit"
+
+![image](https://github.com/OpenFreeEnergy/openfe/assets/11765982/6a7818a7-3617-4a2a-848a-cb85a5c7ef2c)
+
+8. Either drag the unzipped files into the box, or click the gray box to open a selection window for the files  
+
+![image](https://github.com/OpenFreeEnergy/openfe/assets/11765982/5b612570-ba84-46b6-938a-484fe0edf5b1)
+
+9. Wait for the files to finish uploading, then click "Update Release"
+
+
+
+
