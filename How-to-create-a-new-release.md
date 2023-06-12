@@ -1,5 +1,6 @@
 # Release Process: Overview
-First we create a release on GitHub 
+First we create a release on GitHub, then we make a release on conda-forge.
+Once that process is done we can make the container images and single file installers.
 
 ## Create Release on Github
 
