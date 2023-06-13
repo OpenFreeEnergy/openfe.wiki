@@ -31,9 +31,9 @@ Either wait for the conda-forge bot to pickup the new version ([example](https:/
 
 1. Wait for the conda-forge release process to finish. 
 2. Check [here](https://anaconda.org/conda-forge/openfe/files) to see if the new version shows up.
-3. Once the version shows up, go [here](https://github.com/OpenFreeEnergy/openfe/actions/workflows/installer.yaml) and click the "Run workflow" button, select the main branch (should be selected by default) and then click "Run workflow" button. 
+3. Once the version shows up, go [here](https://github.com/OpenFreeEnergy/openfe/actions/workflows/installer.yaml) and click the "Run workflow" button, select the tag that you created for the release (on the tab next to branch) and then click "Run workflow" button. 
 
-![image](https://github.com/OpenFreeEnergy/openfe/assets/11765982/c480a56d-510f-4f60-9bd8-7939ea34e7bd)
+![image](https://github.com/OpenFreeEnergy/openfe/assets/11765982/1069098b-d50d-4723-a9c2-b614f1bcd331)
 
 4. Once the workflow finishes (both jobs need to finish) go to the "Summary" page for the workflow:
 
