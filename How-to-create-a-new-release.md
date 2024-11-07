@@ -36,6 +36,8 @@ Either wait for the conda-forge bot to pickup the new version ([example](https:/
 
 ![image](https://github.com/OpenFreeEnergy/openfe/assets/11765982/1069098b-d50d-4723-a9c2-b614f1bcd331)
 
+### Note: The workflow now should automatically upload the single file installer, so the next steps are not needed.
+
 4. Once the workflow finishes (both jobs need to finish) go to the "Summary" page for the workflow:
 
 ![image](https://github.com/OpenFreeEnergy/openfe/assets/11765982/485e4e74-c56e-4055-abef-639ec0b1ce0e)
