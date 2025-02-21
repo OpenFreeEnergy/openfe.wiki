@@ -11,7 +11,6 @@ Make the PR:
 4. Verify that`docs/CHANGELOG.md` looks correct.
 5. Make the PR and verify that CI/CD passes. 
 6. Merge the PR into `main`.
-7. Make a PR into the [example notebooks repository](https://github.com/OpenFreeEnergy/ExampleNotebooks) to update the version used in `showcase/openfe_showcase.ipynb` and `.binder/environment.yml`
 
 
 ## Create Release on Github
@@ -70,6 +69,5 @@ Either wait for the conda-forge bot to pickup the new version ([example](https:/
 
 9. Wait for the files to finish uploading, then click "Update Release"
 
-
-
+10. Make a PR into the [example notebooks repository](https://github.com/OpenFreeEnergy/ExampleNotebooks) to update the version used in `showcase/openfe_showcase.ipynb` and `.binder/environment.yml`
 
