@@ -23,7 +23,7 @@ Make the PR:
 
 4. Then click "Generate Release Notes"
 5. Add the link to the [openfe website changelog](https://docs.openfree.energy/en/stable/CHANGELOG.html) in the release notes.
-6. Feel free to modify the release notes to add more clarity (for example, if there is a major API change, it can be helpful to add a section telling users how to migrate to new API).
+6. Add a few sentences to summarize the changes (for example, if there is a major API change, it can be helpful to add a section telling users how to migrate to new API).
 
 ## Create Release on Conda-Forge
 
