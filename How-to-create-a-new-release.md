@@ -31,6 +31,12 @@ https://docs.openfree.energy/en/stable/CHANGELOG.html
 
 ## All PRs included in this release:
 ```
+
+5. Make sure "Set as the latest release" is checked, then click "Publish release":
+ 
+![image](https://github.com/user-attachments/assets/a63cef1a-ff57-4602-93c5-fbf7d19b505d)
+
+
 ## Create Release on Conda-Forge
 
 Either wait for the conda-forge bot to pickup the new version ([example](https://github.com/conda-forge/openfe-feedstock/pull/18)) or create a pull request ([example](https://github.com/conda-forge/openfe-feedstock/pull/29)).
