@@ -50,7 +50,6 @@ tar -czvf rbfe_results_parallel_repeats.tar.gz rbfe_results_parallel_repeats/
 <a id="pooch"></a>
 ## Accessing datasets with `pooch`
 
-To access the test data stored on Zenodo, we use the `pooch` library. Follow (`pooch`'s documentation for downloading files using a DOI)[
-https://www.fatiando.org/pooch/latest/protocols.html#doidownloads], as `pooch` has Zenodo-specific support.
+To access the test data stored on Zenodo, we use the `pooch` library. Follow [`pooch`'s documentation for downloading files using a DOI](https://www.fatiando.org/pooch/latest/protocols.html#doidownloads), as `pooch` has Zenodo-specific support.
 
 
