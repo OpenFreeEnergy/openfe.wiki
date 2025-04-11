@@ -33,6 +33,9 @@ tar -czvf rbfe_results_parallel_repeats.tar.gz rbfe_results_parallel_repeats/
 
 - Go to https://zenodo.org/communities/openfedev and click "New upload"
 ![Screenshot 2025-04-07 at 11 07 58 AM](https://github.com/user-attachments/assets/4f0e7019-9e49-4e42-87db-e44d307cbdfa)
+- Add your data:
+![image](https://github.com/user-attachments/assets/026ef80f-af68-48ea-aa1b-a7540bb2d275)
+
 - Fill out all required information, and add a detailed description.
 - We follow semantic versioning for our test data, so new datasets will likely be `v1.0.0` (you may want to use `v0.1.0` in some early development situations).
 - Click "Publish to Community". Metadata can be corrected after publishing, but if you need to make edits to the actual dataset(s), follow the instructions for [updating an existing dataset](#update_existing).
