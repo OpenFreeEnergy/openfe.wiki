@@ -1,6 +1,6 @@
 # Installing Development Versions of `openfe`
 
- ⚠️ **Use these code versions at your own risk - they're still under development! ** ⚠️
+ ⚠️ **Use these code versions at your own risk - they're still under development!** ⚠️
 
 
 This is a guide for installing pre-release versions of `openfe`, meaning that they are not tested.
