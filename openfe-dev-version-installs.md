@@ -16,5 +16,6 @@ Upgrading to numpy v2 and openMM v8.2 requires some additional testing by our de
 
 Install ABFE and SepTop protocols that are still under development with:
 
+``micromamba install -c conda-forge/label/openfe_rc "openfe=1.5.0a0"``
 
 
