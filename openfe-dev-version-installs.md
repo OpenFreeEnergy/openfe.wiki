@@ -14,8 +14,13 @@ Upgrading to numpy v2 and openMM v8.2 requires some additional testing by our de
 
 ## Experimental Protocols
 
-Install ABFE and SepTop protocols that are still under development with:
+You can install a version of OpenFE with the experimental ABFE and SepTop Protocols with:
 
 ``micromamba install -c conda-forge/label/openfe_rc "openfe=1.5.0a0"``
+
+Tutorials for running SepTop and ABFEs can be found here:
+
+**SepTop**: https://github.com/OpenFreeEnergy/ExampleNotebooks/blob/main/openmm_septop/python_tutorial.ipynb
+**ABFEs**: https://github.com/OpenFreeEnergy/ExampleNotebooks/blob/main/abfe_tutorial/python_tutorial.ipynb
 
 
