@@ -16,7 +16,7 @@ Upgrading to numpy v2 and openMM v8.2 requires some additional testing by our de
 
 You can install a version of OpenFE with the experimental ABFE and SepTop Protocols with:
 
-``micromamba install -c conda-forge/label/openfe_rc "openfe=1.5.0a0"``
+``micromamba install -c conda-forge/label/openfe_rc "openfe=1.5.0a1"``
 
 Tutorials for running SepTop and ABFEs can be found here:
 
