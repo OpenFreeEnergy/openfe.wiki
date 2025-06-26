@@ -7,8 +7,8 @@ Once that process is done we can make the container images and single file insta
 Make the PR:
 1. Create a new release-prep branch corresponding to the version name, e.g. `release-prep-v1.2.0`.  Note: please follow [semantic versioning](https://semver.org/).
 2. Check that all user-relevant updates are included in the `news/` rever `.rst` files. You can backfill any additional items by making a new .rst, e.g. `backfill.rst`
-3. Run [rever](https://regro.github.io/rever-docs/index.html#), e.g. `rever 1.2.0`. This will auto-commit `docs/CHANGELOG.md` and remove the `.rst` files from `news/`. 
-4. Verify that`docs/CHANGELOG.md` looks correct. Add a few sentences to summarize the changes (for example, if there is a major API change, it can be helpful to add a section telling users how to migrate to new API).
+3. Run [rever](https://regro.github.io/rever-docs/index.html#), e.g. `rever 1.2.0`. This will auto-commit `docs/CHANGELOG.rst` and remove the `.rst` files from `news/`. 
+4. Verify that`docs/CHANGELOG.rst` looks correct. Add a few sentences to summarize the changes (for example, if there is a major API change, it can be helpful to add a section telling users how to migrate to new API).
 5. Make the PR and verify that CI/CD passes. 
 6. Merge the PR into `main`.
 
