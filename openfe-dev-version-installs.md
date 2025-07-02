@@ -13,8 +13,8 @@ You can install a version of OpenFE with the experimental ABFE and SepTop Protoc
 
 Tutorials for running SepTop and ABFEs can be found here:
 
-**SepTop**: https://github.com/OpenFreeEnergy/ExampleNotebooks/blob/main/openmm_septop/python_tutorial.ipynb
+**SepTop**: https://github.com/OpenFreeEnergy/ExampleNotebooks/blob/main/openmm_septop/septop_tutorial.ipynb
 
-**ABFEs**: https://github.com/OpenFreeEnergy/ExampleNotebooks/blob/main/abfe_tutorial/python_tutorial.ipynb
+**ABFEs**: https://github.com/OpenFreeEnergy/ExampleNotebooks/blob/main/abfe_tutorial/abfe_tutorial.ipynb
 
 
