@@ -9,7 +9,7 @@ This is a guide for installing pre-release versions of `openfe`, meaning that th
 
 You can install a version of OpenFE with the experimental ABFE and SepTop Protocols with:
 
-``micromamba install -c conda-forge/label/openfe_rc "openfe=1.6.0a0"``
+``micromamba install -c conda-forge/label/openfe_rc "openfe=1.7.0a0"``
 
 Tutorials for running SepTop and ABFEs can be found here:
 
