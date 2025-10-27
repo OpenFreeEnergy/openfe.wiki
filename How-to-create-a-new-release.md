@@ -52,6 +52,12 @@ Either wait for the conda-forge bot to pickup the new version ([example](https:/
 
 4. After the workflow finishes, the images should show up [here](https://github.com/OpenFreeEnergy/openfe/pkgs/container/openfe)
 
+## Create the `conda-lock` file
+1. Wait for the conda-forge release process to finish
+2. Check [here](https://anaconda.org/conda-forge/openfe/files) to see if the new version shows up.
+3 Once the version shows up, go [here](https://github.com/OpenFreeEnergy/openfe/actions/workflows/gen-lock-file.yaml) and click the "Run workflow" button, select the tag that you created for the release (on the tab next to branch) and then click "Run workflow" button.
+
+
 ## Create Single File Installers
 
 1. Wait for the conda-forge release process to finish. 
