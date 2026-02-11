@@ -27,7 +27,7 @@ Make the PR:
 ```
 ## Changelog for humans
 
-https://docs.openfree.energy/en/stable/CHANGELOG.html#vx-x-x
+https://docs.openfree.energy/en/latest/CHANGELOG.html#vx-x-x
 
 ## All PRs included in this release:
 ```
