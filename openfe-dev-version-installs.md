@@ -11,6 +11,6 @@ You can install a version of OpenFE with the experimental membrane support with:
 
 ``micromamba install -c conda-forge/label/openfe_rc "openfe=1.9.1dev0"``
 
-An example notebook can be found at https://github.com/OpenFreeEnergy/ExampleNotebooks/pull/286
+An example notebook can be found at https://github.com/OpenFreeEnergy/ExampleNotebooks/blob/membrane_tutorial/openmm_rbfe/rbfe_membrane_protein.ipynb
 
 
