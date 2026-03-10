@@ -5,16 +5,12 @@
 
 This is a guide for installing pre-release versions of `openfe`, meaning that they are not tested.
 
-## Experimental Protocols
+## Experimental Membrane Support
+You can install a version of OpenFE with the experimental membrane support with:
 
-You can install a version of OpenFE with the experimental ABFE and SepTop Protocols with:
 
-``micromamba install -c conda-forge/label/openfe_rc "openfe=1.7.0a1"``
+``micromamba install -c conda-forge/label/openfe_rc "openfe=1.9.1dev0"``
 
-Tutorials for running SepTop and ABFEs can be found here:
-
-**SepTop**: https://github.com/OpenFreeEnergy/ExampleNotebooks/blob/main/openmm_septop/septop_tutorial.ipynb
-
-**ABFEs**: https://github.com/OpenFreeEnergy/ExampleNotebooks/blob/main/abfe_tutorial/abfe_tutorial.ipynb
+An example notebook can be found at https://github.com/OpenFreeEnergy/ExampleNotebooks/pull/286
 
 
