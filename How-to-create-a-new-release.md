@@ -45,7 +45,7 @@ Either wait for the conda-forge bot to pickup the new version ([example](https:/
 
 1. Wait for the conda-forge release process to finish. 
 2. Check [here](https://anaconda.org/conda-forge/openfe/files) to see if the new version shows up.
-3. Once the version shows up, go [here](https://github.com/OpenFreeEnergy/openfe/actions/workflows/docker.yaml) and click the "Run workflow" button, select the tag that you created for the release (on the tab next to branch) and then click "Run workflow" button. 
+3. Once the version shows up, go [here](https://github.com/OpenFreeEnergy/openfe/actions/workflows/release-docker-image.yaml) and click the "Run workflow" button, select the tag that you created for the release (on the tab next to branch) and then click "Run workflow" button. 
 
 ![image](https://github.com/OpenFreeEnergy/openfe/assets/11765982/2ce7e0ca-2d89-46eb-b919-c43b5f3ac5a2)
 
@@ -55,14 +55,14 @@ Either wait for the conda-forge bot to pickup the new version ([example](https:/
 ## Create the `conda-lock` file
 1. Wait for the conda-forge release process to finish
 2. Check [here](https://anaconda.org/conda-forge/openfe/files) to see if the new version shows up.
-3 Once the version shows up, go [here](https://github.com/OpenFreeEnergy/openfe/actions/workflows/gen-lock-file.yaml) and click the "Run workflow" button, select the tag that you created for the release (on the tab next to branch) and then click "Run workflow" button.
+3 Once the version shows up, go [here](https://github.com/OpenFreeEnergy/openfe/actions/workflows/release-make-condalock.yaml) and click the "Run workflow" button, select the tag that you created for the release (on the tab next to branch) and then click "Run workflow" button.
 
 
 ## Create Single File Installers
 
 1. Wait for the conda-forge release process to finish. 
 2. Check [here](https://anaconda.org/conda-forge/openfe/files) to see if the new version shows up.
-3. Once the version shows up, go [here](https://github.com/OpenFreeEnergy/openfe/actions/workflows/installer.yaml) and click the "Run workflow" button, select the tag that you created for the release (on the tab next to branch) and then click "Run workflow" button. 
+3. Once the version shows up, go [here](https://github.com/OpenFreeEnergy/openfe/actions/workflows/release-installers.yaml) and click the "Run workflow" button, select the tag that you created for the release (on the tab next to branch) and then click "Run workflow" button. 
 
 ![image](https://github.com/OpenFreeEnergy/openfe/assets/11765982/1069098b-d50d-4723-a9c2-b614f1bcd331)
 
