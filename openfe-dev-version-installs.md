@@ -17,7 +17,7 @@ on systems containing protein-membrane systems is available for early testing.
 
 You can install a the experimental release of `openfe` with membrane support via mamba/conda/micromamba:
 
-``micromamba install -c conda-forge/label/openfe_dev -c conda-forge/label/gufe_rc "openfe=1.9.1.dev0"``
+``micromamba install -c conda-forge/label/openfe_dev -c conda-forge/label/gufe_rc -c conda-forge "openfe=1.9.1.dev0"``
 
 
 We also provide an [example notebook](https://github.com/OpenFreeEnergy/ExampleNotebooks/blob/membrane_tutorial/openmm_rbfe/rbfe_membrane_protein.ipynb) which demonstrates how to load and set up alchemical transformations containing a protein-membrane system using our API.
