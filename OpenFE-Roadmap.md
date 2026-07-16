@@ -6,6 +6,7 @@ We are constantly working on benchmarking and validating our tools to enable us 
 introducing new sampling methods) will be necessary.
 
 * Objective 2: Enhancing Performance
+We continually look for opportunities to lower the GPU-hours per transformation — through collaborating to develop advanced features in MD engines, to more efficient lambda scheduling, and the elimination of redundant sampling — so that a fixed compute budget covers more ligands.
 
 * Objective 3: Expanding Domain of Applicability
 
